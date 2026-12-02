@@ -35,3 +35,23 @@ HALO/
 │   └── sample4/
 │
 └── README.md
+```
+
+## License
+
+HALO's original source code and software documentation are licensed under the
+[MIT License](LICENSE). Third-party code retains its original copyright and
+license notices; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+The audio files and spectrogram images under `samples/` are excluded from this
+software license. Their source and redistribution terms have not been specified
+in this repository, and the MIT License does not grant rights to those assets.
+
+## Acknowledgements
+
+HALO builds on [GTCRN](https://github.com/Xiaobin-Rong/gtcrn). Its training
+scripts and configuration also contain code or structure matching
+[SEtrain](https://github.com/Xiaobin-Rong/SEtrain), which acknowledges
+[Sheffield Clarity CEC1 Entry](https://github.com/TuZehai/Sheffield_Clarity_CEC1_Entry).
+The corresponding copyright and license notices are retained in
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

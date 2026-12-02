@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2024 Rong Xiaobin
+# See ../THIRD_PARTY_NOTICES.md for the upstream MIT license.
 """
 GTCRN + HALO
 """
